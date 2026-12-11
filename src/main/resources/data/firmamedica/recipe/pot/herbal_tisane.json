@@ -1,0 +1,24 @@
+{
+  "type": "tfc:pot",
+  "duration": 1500,
+  "fluid_ingredient": {
+    "amount": 1000,
+    "fluid": "minecraft:water"
+  },
+  "ingredients": [
+    {
+      "tag": "firmamedica:headache_herbs"
+    },
+    {
+      "tag": "firmamedica:headache_herbs"
+    },
+    {
+      "tag": "firmamedica:headache_herbs"
+    }
+  ],
+  "temperature": 300.0,
+  "fluid_output": {
+    "amount": 1000,
+    "id": "firmamedica:herbal_tisane"
+  }
+}

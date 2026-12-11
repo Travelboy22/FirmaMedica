@@ -1,0 +1,12 @@
+{
+  "fluid": "firmamedica:lavender_oil",
+  "fluid_amount": 25,
+  "heal": 1.0,
+  "effects": [
+    {
+      "effect": "firmamedica:clear_headed",
+      "duration": 3600,
+      "amplifier": 0
+    }
+  ]
+}

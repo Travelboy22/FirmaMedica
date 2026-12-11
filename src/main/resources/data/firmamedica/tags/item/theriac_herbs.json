@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "firmalife:plant/oregano",
+      "required": false
+    },
+    {
+      "id": "firmalife:spice/bay_leaves",
+      "required": false
+    }
+  ]
+}

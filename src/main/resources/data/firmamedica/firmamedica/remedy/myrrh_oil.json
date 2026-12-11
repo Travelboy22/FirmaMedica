@@ -1,0 +1,17 @@
+{
+  "fluid": "firmamedica:myrrh_oil",
+  "fluid_amount": 25,
+  "heal": 2.0,
+  "effects": [
+    {
+      "effect": "firmamedica:mending",
+      "duration": 900,
+      "amplifier": 0
+    },
+    {
+      "effect": "firmamedica:cleansed",
+      "duration": 600,
+      "amplifier": 0
+    }
+  ]
+}

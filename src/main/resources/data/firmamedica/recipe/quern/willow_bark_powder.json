@@ -1,0 +1,10 @@
+{
+  "type": "tfc:quern",
+  "ingredient": {
+    "item": "firmamedica:willow_bark"
+  },
+  "result": {
+    "count": 2,
+    "id": "firmamedica:willow_bark_powder"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Gathering Herbs",
+  "category": "tfc:firmamedica",
+  "icon": "firmamedica:wild_lavender",
+  "sortnum": 1,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "firmamedica:wild_mint,firmamedica:wild_lavender",
+      "title": "Mint and Lavender",
+      "text": "$(thing)Mint$() grows wild where the ground is wet and the air cool to mild. $(thing)Lavender$() likes warm, dry, open hillsides."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Cutting Herbs",
+      "text": "Pull a wild herb by hand for a few sprigs. Cut it with a $(thing)knife$() or $(thing)scythe$() and you take the plant too, to set down in a garden.$(br2)Fresh sprigs wilt like any greens. Dry them on a $(l:firmalife/drying)Drying Mat$() to keep them."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Willow Bark",
+      "text": "The bark of the $(thing)willow$() is the oldest cure for pain. Take a $(thing)knife$() to a willow log and $(item)use$() it: the log is stripped and the bark falls free.$(br2)Poppy, calendula and milfoil grow wild too. Calendula and milfoil are wound herbs."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Myrrh and Frankincense",
+      "text": "These resins come from far across the sea and do not grow here. They turn up now and then in $(thing)old chests$() and ruins.$(br2)Ground fine, they go into $(l:firmamedica/oils)Myrrh Oil$() and $(l:firmamedica/draughts)Theriac$()."
+    }
+  ]
+}

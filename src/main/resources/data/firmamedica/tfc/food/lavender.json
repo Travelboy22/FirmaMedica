@@ -1,0 +1,8 @@
+{
+  "ingredient": {
+    "item": "firmamedica:lavender"
+  },
+  "hunger": 0,
+  "saturation": 0.0,
+  "decay_modifier": 1.5
+}

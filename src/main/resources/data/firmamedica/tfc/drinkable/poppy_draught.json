@@ -1,0 +1,15 @@
+{
+  "ingredient": {
+    "fluid": "firmamedica:poppy_draught"
+  },
+  "water": 3.0,
+  "intoxication": 1500,
+  "effects": [
+    {
+      "effect": "firmamedica:eased",
+      "duration": 4800,
+      "amplifier": 1,
+      "chance": 1.0
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "type": "tfc:quern",
+  "ingredient": {
+    "item": "firmamedica:dried_mint"
+  },
+  "result": {
+    "count": 2,
+    "id": "firmamedica:mint_powder"
+  }
+}

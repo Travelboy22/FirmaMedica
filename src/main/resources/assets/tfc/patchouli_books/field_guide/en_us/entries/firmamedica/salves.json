@@ -1,0 +1,25 @@
+{
+  "name": "Salves and Poultices",
+  "category": "tfc:firmamedica",
+  "icon": "firmamedica:wound_salve",
+  "sortnum": 5,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "firmamedica:wound_salve",
+      "title": "Wound Salve",
+      "text": "Boil $(thing)Beeswax$(), $(thing)Honey$(), and two wound herbs ($(thing)Calendula$() or $(thing)Milfoil$()) in a pot of 250 mB $(thing)Olive Oil$(). Makes two pots of salve."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Applying Salve",
+      "text": "Hold $(item)use$() to spread it on your own wounds, or $(item)use$() it on another creature. Each pot holds four dressings.$(br2)It restores a little health at once and gives $(thing)Mending$() for a minute."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "firmamedica:crafting/herb_poultice",
+      "text": "A $(thing)Poultice$(): two wound herbs and honey bound in cloth. Used once, it mends fast and eases the pain."
+    }
+  ]
+}

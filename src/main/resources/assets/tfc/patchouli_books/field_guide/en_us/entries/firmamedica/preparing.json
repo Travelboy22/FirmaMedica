@@ -1,0 +1,59 @@
+{
+  "name": "Drying and Grinding",
+  "category": "tfc:firmamedica",
+  "icon": "firmamedica:lavender_powder",
+  "sortnum": 2,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Preparing Herbs",
+      "text": "Most herbs are dried before use and then ground fine in a $(l:crafting/quern)Quern$(). Powders keep for as long as you like."
+    },
+    {
+      "type": "tfc:drying_recipe",
+      "recipe": "firmamedica:drying/dried_mint",
+      "text": "Mint dries on the mat."
+    },
+    {
+      "type": "tfc:drying_recipe",
+      "recipe": "firmamedica:drying/dried_lavender",
+      "text": "So does lavender."
+    },
+    {
+      "type": "tfc:drying_recipe",
+      "recipe": "firmamedica:drying/dried_poppy",
+      "text": "Poppies are dried for their seed heads."
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "firmamedica:quern/willow_bark_powder",
+      "text": "Willow bark grinds without drying."
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "firmamedica:quern/poppy_powder",
+      "text": "Dried poppy heads give ground poppy."
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "firmamedica:quern/mint_powder",
+      "text": "Dried mint, ground."
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "firmamedica:quern/lavender_powder",
+      "text": "Dried lavender, ground."
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "firmamedica:quern/myrrh_powder",
+      "text": "Myrrh resin, ground."
+    },
+    {
+      "type": "tfc:quern_recipe",
+      "recipe": "firmamedica:quern/frankincense_powder",
+      "text": "Frankincense, ground."
+    }
+  ]
+}

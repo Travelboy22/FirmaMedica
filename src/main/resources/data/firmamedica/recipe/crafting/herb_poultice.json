@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "firmamedica:poultice_cloth"
+    },
+    {
+      "tag": "firmamedica:wound_herbs"
+    },
+    {
+      "tag": "firmamedica:wound_herbs"
+    },
+    {
+      "tag": "tfc:foods/sweeteners"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "firmamedica:herb_poultice"
+  }
+}

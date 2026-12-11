@@ -1,0 +1,16 @@
+{
+  "item": "firmamedica:herb_poultice",
+  "heal": 4.0,
+  "effects": [
+    {
+      "effect": "firmamedica:mending",
+      "duration": 600,
+      "amplifier": 1
+    },
+    {
+      "effect": "firmamedica:eased",
+      "duration": 600,
+      "amplifier": 0
+    }
+  ]
+}

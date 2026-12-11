@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "firmamedica:willow_decoction",
+    "firmamedica:poppy_draught",
+    "firmamedica:herbal_tisane",
+    "firmamedica:theriac"
+  ]
+}

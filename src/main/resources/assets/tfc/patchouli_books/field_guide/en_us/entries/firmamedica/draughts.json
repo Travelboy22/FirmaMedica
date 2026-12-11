@@ -1,0 +1,34 @@
+{
+  "name": "Draughts",
+  "category": "tfc:firmamedica",
+  "icon": "firmamedica:willow_bark_powder",
+  "sortnum": 3,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Draughts",
+      "text": "Draughts are boiled in a $(l:food/pot)Pot$() over the fire, then poured into a $(l:getting_started/pottery#jug)Jug$() to drink. A full pot makes 1000 mB, enough for many doses.$(br2)Wine draughts go to the head a little, as wine does."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Willow Decoction",
+      "text": "$(thing)Water$() and three $(thing)Ground Willow Bark$().$(br2)Gives $(thing)Eased$() for two minutes: the common remedy for aches, a sore back after the harvest, or a soldier's tired legs."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Poppy Draught",
+      "text": "$(thing)Wine$(), two $(thing)Ground Poppy$() and $(thing)Honey$().$(br2)A stronger $(thing)Eased$() that lasts four minutes. Keep it for real suffering; the wine and the poppy both cloud the mind."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Herbal Tisane",
+      "text": "$(thing)Water$() and any three of: ground or dried mint and lavender, bay leaves, basil leaves.$(br2)Gives $(thing)Clear-headed$() for three minutes and quenches thirst well. A cure for the headache and the heaving stomach."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Theriac",
+      "text": "$(thing)Wine$(), $(thing)Ground Myrrh$(), $(thing)Ground Frankincense$(), $(thing)Honey$() and $(thing)Oregano$() or bay leaves.$(br2)The great antidote. Gives $(thing)Cleansed$() for five minutes, which purges poison and keeps it out, and a little $(thing)Mending$()."
+    }
+  ]
+}

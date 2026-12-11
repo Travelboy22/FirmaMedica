@@ -1,0 +1,10 @@
+{
+  "type": "firmalife:drying",
+  "ingredient": {
+    "item": "firmamedica:mint"
+  },
+  "result": {
+    "count": 1,
+    "id": "firmamedica:dried_mint"
+  }
+}

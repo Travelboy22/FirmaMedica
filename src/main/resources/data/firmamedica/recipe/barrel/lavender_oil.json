@@ -1,0 +1,16 @@
+{
+  "type": "tfc:barrel_sealed",
+  "duration": 8000,
+  "input_fluid": {
+    "amount": 250,
+    "fluid": "tfc:olive_oil"
+  },
+  "input_item": {
+    "item": "firmamedica:lavender_powder",
+    "count": 1
+  },
+  "output_fluid": {
+    "amount": 250,
+    "id": "firmamedica:lavender_oil"
+  }
+}

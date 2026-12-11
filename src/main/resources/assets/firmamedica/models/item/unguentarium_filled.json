@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "firmamedica:item/unguentarium",
+    "layer1": "firmamedica:item/unguentarium_oil"
+  }
+}

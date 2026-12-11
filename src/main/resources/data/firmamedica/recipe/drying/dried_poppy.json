@@ -1,0 +1,10 @@
+{
+  "type": "firmalife:drying",
+  "ingredient": {
+    "item": "tfc:plant/poppy"
+  },
+  "result": {
+    "count": 1,
+    "id": "firmamedica:dried_poppy"
+  }
+}

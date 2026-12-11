@@ -1,0 +1,32 @@
+{
+  "type": "tfc:pot",
+  "duration": 1500,
+  "fluid_ingredient": {
+    "amount": 1000,
+    "tag": "firmalife:wine"
+  },
+  "ingredients": [
+    {
+      "item": "firmamedica:poppy_powder"
+    },
+    {
+      "item": "firmamedica:poppy_powder"
+    },
+    {
+      "type": "tfc:and",
+      "children": [
+        {
+          "tag": "tfc:foods/sweeteners"
+        },
+        {
+          "type": "tfc:not_rotten"
+        }
+      ]
+    }
+  ],
+  "temperature": 300.0,
+  "fluid_output": {
+    "amount": 1000,
+    "id": "firmamedica:poppy_draught"
+  }
+}

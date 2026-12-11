@@ -1,0 +1,12 @@
+{
+  "type": "firmamedica:add_resin",
+  "conditions": [],
+  "item": "firmamedica:frankincense",
+  "chance": 0.06,
+  "min": 1,
+  "max": 3,
+  "tables": [
+    "minecraft:chests/",
+    "tfc_ruins:"
+  ]
+}

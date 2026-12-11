@@ -1,0 +1,39 @@
+{
+  "name": "Oils and the Unguentarium",
+  "category": "tfc:firmamedica",
+  "icon": "firmamedica:unguentarium",
+  "sortnum": 4,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Healing Oils",
+      "text": "Herbs steeped in $(thing)Olive Oil$() give their virtue to it. Seal a $(l:crafting/barrels)Barrel$() of olive oil with the ground herb and leave it for eight hours.$(br2)Oils are not drunk. They are rubbed on the skin, from a small clay flask called an $(thing)unguentarium$()."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "firmamedica:knapping/unfired_unguentarium",
+      "text": "Knapped from clay..."
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "firmamedica:heating/unguentarium",
+      "text": "...and fired like any pottery."
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "firmamedica:barrel/lavender_oil",
+      "text": "$(thing)Lavender Oil$(): Clear-headed for three minutes, and soothes a little."
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "firmamedica:barrel/myrrh_oil",
+      "text": "$(thing)Myrrh Oil$(), from myrrh or frankincense: Mending, and keeps a wound clean."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Using the Flask",
+      "text": "Fill the unguentarium at the barrel, as you would a jug. It holds 100 mB, four doses.$(br2)Hold $(item)use$() to anoint yourself. $(item)Use$() it on another creature to anoint them instead. A tired horse or a hurt dog is treated the same as a man."
+    }
+  ]
+}

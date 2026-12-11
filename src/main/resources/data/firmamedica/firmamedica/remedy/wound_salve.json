@@ -1,0 +1,11 @@
+{
+  "item": "firmamedica:wound_salve",
+  "heal": 2.0,
+  "effects": [
+    {
+      "effect": "firmamedica:mending",
+      "duration": 1200,
+      "amplifier": 0
+    }
+  ]
+}

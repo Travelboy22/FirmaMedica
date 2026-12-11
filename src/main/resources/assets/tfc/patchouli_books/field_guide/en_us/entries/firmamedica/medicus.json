@@ -1,0 +1,24 @@
+{
+  "name": "The Medicus' Art",
+  "category": "tfc:firmamedica",
+  "icon": "firmamedica:herb_poultice",
+  "sortnum": 0,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "The Medicus' Art",
+      "text": "A soldier on the march, a farmer at harvest and a smith at the forge all suffer the same few ills. A good $(thing)medicus$() knows four remedies for them.$(br2)None is a potion. Each is a plain thing of herbs, oil, wine and honey, made with the tools of the hearth."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Four Remedies",
+      "text": "$(thing)Eased$(): pain dulled. Weakness, slowness and fatigue lift, and blows land softer.$(br)$(thing)Clear-headed$(): nausea and dimmed sight lift.$(br)$(thing)Cleansed$(): poison and a sour stomach are purged.$(br)$(thing)Mending$(): wounds close, slowly."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "While It Lasts",
+      "text": "A remedy does not only cure. While its effect lasts, the same ailment cannot take hold again.$(br2)Drink draughts from a $(l:getting_started/pottery#jug)Jug$(). Oils are rubbed on from an $(l:firmamedica/oils)Unguentarium$(). Salves and poultices are spread by hand, on yourself or on a wounded beast."
+    }
+  ]
+}

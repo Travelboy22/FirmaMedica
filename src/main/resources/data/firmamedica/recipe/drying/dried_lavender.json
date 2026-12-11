@@ -1,0 +1,10 @@
+{
+  "type": "firmalife:drying",
+  "ingredient": {
+    "item": "firmamedica:lavender"
+  },
+  "result": {
+    "count": 1,
+    "id": "firmamedica:dried_lavender"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "ingredient": {
+    "fluid": "firmamedica:willow_decoction"
+  },
+  "water": 5.0,
+  "effects": [
+    {
+      "effect": "firmamedica:eased",
+      "duration": 2400,
+      "amplifier": 0,
+      "chance": 1.0
+    }
+  ]
+}

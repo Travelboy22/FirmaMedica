@@ -1,0 +1,21 @@
+{
+  "ingredient": {
+    "fluid": "firmamedica:theriac"
+  },
+  "water": 3.0,
+  "intoxication": 1000,
+  "effects": [
+    {
+      "effect": "firmamedica:cleansed",
+      "duration": 6000,
+      "amplifier": 0,
+      "chance": 1.0
+    },
+    {
+      "effect": "firmamedica:mending",
+      "duration": 600,
+      "amplifier": 0,
+      "chance": 1.0
+    }
+  ]
+}

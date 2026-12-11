@@ -1,0 +1,16 @@
+{
+  "values": [
+    "firmamedica:mint_powder",
+    "firmamedica:lavender_powder",
+    "firmamedica:dried_mint",
+    "firmamedica:dried_lavender",
+    {
+      "id": "firmalife:spice/bay_leaves",
+      "required": false
+    },
+    {
+      "id": "firmalife:spice/basil_leaves",
+      "required": false
+    }
+  ]
+}

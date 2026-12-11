@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "#tfc:grass",
+      "required": false
+    },
+    {
+      "id": "#tfc:dirt",
+      "required": false
+    },
+    {
+      "id": "#tfc:farmland",
+      "required": false
+    }
+  ]
+}
