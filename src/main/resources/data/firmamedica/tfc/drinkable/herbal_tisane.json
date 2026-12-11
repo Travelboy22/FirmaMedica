@@ -3,6 +3,7 @@
     "fluid": "firmamedica:herbal_tisane"
   },
   "water": 8.0,
+  "may_drink_when_full": true,
   "effects": [
     {
       "effect": "firmamedica:clear_headed",

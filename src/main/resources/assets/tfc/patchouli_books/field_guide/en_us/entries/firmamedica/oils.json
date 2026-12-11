@@ -1,5 +1,5 @@
 {
-  "name": "Oils and the Unguentarium",
+  "name": "Healing Oils",
   "category": "tfc:firmamedica",
   "icon": "firmamedica:unguentarium",
   "sortnum": 4,
@@ -7,7 +7,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Healing Oils",
+      "title": "Steeping Oils",
       "text": "Herbs steeped in $(thing)Olive Oil$() give their virtue to it. Seal a $(l:crafting/barrels)Barrel$() of olive oil with the ground herb and leave it for eight hours.$(br2)Oils are not drunk. They are rubbed on the skin, from a small clay flask called an $(thing)unguentarium$()."
     },
     {

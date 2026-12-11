@@ -24,8 +24,9 @@ public record Remedy(ResourceLocation id, Predicate<net.minecraft.world.item.Ite
                      float heal, List<EffectEntry> effects) {
 
     public record EffectEntry(Holder<MobEffect> effect, int duration, int amplifier) {
+        /** No swirl particles (remedies are not potions); the icon and timer still show. */
         public MobEffectInstance create() {
-            return new MobEffectInstance(effect, duration, amplifier);
+            return new MobEffectInstance(effect, duration, amplifier, false, false, true);
         }
     }
 }

@@ -133,7 +133,8 @@ drinkable = {
     'theriac': dict(water=3.0, intoxication=1000, effects=[('cleansed', 6000, 0), ('mending', 600, 0)]),
 }
 for d, v in drinkable.items():
-    o = {'ingredient': {'fluid': f'{M}:{d}'}, 'water': v['water']}
+    # remedies can be taken even when not thirsty
+    o = {'ingredient': {'fluid': f'{M}:{d}'}, 'water': v['water'], 'may_drink_when_full': True}
     if 'intoxication' in v:
         o['intoxication'] = v['intoxication']
     o['effects'] = [{'effect': f'{M}:{e}', 'duration': t, 'amplifier': a, 'chance': 1.0} for e, t, a in v['effects']]

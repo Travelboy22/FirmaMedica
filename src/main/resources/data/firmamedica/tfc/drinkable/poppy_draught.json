@@ -3,6 +3,7 @@
     "fluid": "firmamedica:poppy_draught"
   },
   "water": 3.0,
+  "may_drink_when_full": true,
   "intoxication": 1500,
   "effects": [
     {

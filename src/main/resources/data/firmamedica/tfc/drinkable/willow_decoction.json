@@ -3,6 +3,7 @@
     "fluid": "firmamedica:willow_decoction"
   },
   "water": 5.0,
+  "may_drink_when_full": true,
   "effects": [
     {
       "effect": "firmamedica:eased",
