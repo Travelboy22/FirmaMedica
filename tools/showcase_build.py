@@ -153,8 +153,10 @@ sign(10, 10, ["Firma Medica", "Remedies in the", "chest. Field guide:", "Medicin
 rows = [(3, f"{M}:wild_mint"), (6, f"{M}:wild_lavender"), (9, "tfc:plant/poppy"),
         (12, "tfc:plant/calendula"), (15, "tfc:plant/milfoil")]
 fill(17, -1, 2, 30, -1, 16, "tfc:grass/mollisol")
-for z, plant in rows:
+for z, plant in rows[:-1]:
     fill(18, 0, z, 29, 0, z, plant)
+# milfoil is a TFC fresh water plant and breaks off dry ground: grow it in a one block deep channel
+fill(18, -1, 15, 29, -1, 15, "tfc:plant/milfoil[fluid=water]")
 names = {3: "Mint", 6: "Lavender", 9: "Poppy", 12: "Calendula", 15: "Milfoil"}
 for z, _ in rows:
     sign(17, z, [names[z]], rot=4)
