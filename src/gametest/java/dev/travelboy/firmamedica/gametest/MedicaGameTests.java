@@ -7,6 +7,7 @@ import dev.travelboy.firmamedica.item.UnguentariumItem;
 import dev.travelboy.firmamedica.registry.FMBlocks;
 import dev.travelboy.firmamedica.registry.FMEffects;
 import dev.travelboy.firmamedica.registry.FMFluids;
+import dev.travelboy.firmamedica.FMConfig;
 import dev.travelboy.firmamedica.registry.FMItems;
 import dev.travelboy.firmamedica.remedy.Remedy;
 import dev.travelboy.firmamedica.remedy.RemedyLogic;
@@ -234,6 +235,43 @@ public class MedicaGameTests {
             int bark = drops.stream().filter(e -> e.getItem().is(FMItems.WILLOW_BARK.get())).mapToInt(e -> e.getItem().getCount()).sum();
             check(h, bark == 2, "expected 2 willow bark, got " + bark);
             check(h, knife.getDamageValue() == 1, "knife should take 1 damage");
+            h.succeed();
+        });
+    }
+
+    private static void tapWithKnife(GameTestHelper h, BlockPos rel, String log, ItemStack knife) {
+        h.setBlock(rel.below(), Blocks.STONE);
+        h.setBlock(rel, block(log));
+        Player player = h.makeMockPlayer(GameType.SURVIVAL);
+        player.setItemInHand(InteractionHand.MAIN_HAND, knife);
+        BlockPos abs = h.absolutePos(rel);
+        var event = NeoForge.EVENT_BUS.post(new PlayerInteractEvent.RightClickBlock(player, InteractionHand.MAIN_HAND, abs,
+                new BlockHitResult(Vec3.atCenterOf(abs), Direction.NORTH, abs, false)));
+        check(h, event.isCanceled(), "knife on " + log + " should be handled");
+        }
+
+    @GameTest(template = T, timeoutTicks = 60)
+    public static void knifeTapsResinOnlyWhereWarm(GameTestHelper h) {
+        double chance = FMConfig.RESIN_CHANCE.get(), minT = FMConfig.RESIN_MIN_TEMPERATURE.get();
+        ItemStack knife = new ItemStack(BuiltInRegistries.ITEM.get(ResourceLocation.parse("tfc:metal/knife/copper")));
+        // warm enough everywhere, always weeps: acacia gives myrrh
+        FMConfig.RESIN_CHANCE.set(1.0);
+        FMConfig.RESIN_MIN_TEMPERATURE.set(-50.0);
+        tapWithKnife(h, new BlockPos(2, 2, 2), "tfc:wood/log/acacia", knife);
+        // too cold everywhere: kapok is stripped but gives nothing
+        FMConfig.RESIN_MIN_TEMPERATURE.set(50.0);
+        tapWithKnife(h, new BlockPos(5, 2, 5), "tfc:wood/log/kapok", knife);
+        FMConfig.RESIN_CHANCE.set(chance);
+        FMConfig.RESIN_MIN_TEMPERATURE.set(minT);
+        h.runAfterDelay(2, () -> {
+            check(h, h.getBlockState(new BlockPos(2, 2, 2)).is(block("tfc:wood/stripped_log/acacia")), "acacia should be stripped");
+            check(h, h.getBlockState(new BlockPos(5, 2, 5)).is(block("tfc:wood/stripped_log/kapok")), "kapok should be stripped");
+            List<ItemEntity> drops = h.getEntities(EntityType.ITEM);
+            int myrrh = drops.stream().filter(e -> e.getItem().is(FMItems.MYRRH.get())).mapToInt(e -> e.getItem().getCount()).sum();
+            int frank = drops.stream().filter(e -> e.getItem().is(FMItems.FRANKINCENSE.get())).mapToInt(e -> e.getItem().getCount()).sum();
+            check(h, myrrh == 1, "expected 1 myrrh from warm acacia, got " + myrrh);
+            check(h, frank == 0, "cold kapok should give no frankincense, got " + frank);
+            check(h, knife.getDamageValue() == 2, "knife should take 1 damage per tap");
             h.succeed();
         });
     }

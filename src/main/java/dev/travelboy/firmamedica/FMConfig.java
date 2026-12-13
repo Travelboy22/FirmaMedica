@@ -18,6 +18,9 @@ public final class FMConfig {
     public static final ModConfigSpec.IntValue UNGUENTARIUM_CAPACITY;
     public static final ModConfigSpec.IntValue BARK_PER_LOG;
     public static final ModConfigSpec.BooleanValue BARK_STRIPPING;
+    public static final ModConfigSpec.BooleanValue RESIN_TAPPING;
+    public static final ModConfigSpec.DoubleValue RESIN_CHANCE;
+    public static final ModConfigSpec.DoubleValue RESIN_MIN_TEMPERATURE;
     public static final ModConfigSpec.DoubleValue RESIN_LOOT_MULTIPLIER;
 
     static {
@@ -41,6 +44,13 @@ public final class FMConfig {
                 .define("knifeBarkStripping", true);
         BARK_PER_LOG = b.comment("Willow bark dropped per stripped log. Default 2, range 1 to 16.")
                 .defineInRange("barkPerLog", 2, 1, 16);
+        RESIN_TAPPING = b.comment("Right-clicking an acacia log (myrrh) or kapok log (frankincense) with a knife strips it",
+                        "and may drop a lump of resin. Default true.")
+                .define("knifeResinTapping", true);
+        RESIN_CHANCE = b.comment("Chance that a tapped log drops a resin. Default 0.35, range 0 to 1.")
+                .defineInRange("resinChance", 0.35, 0.0, 1.0);
+        RESIN_MIN_TEMPERATURE = b.comment("Lowest average yearly temperature (C) where a tree gives resin. Colder trees give none. Default 15.")
+                .defineInRange("resinMinTemperature", 15.0, -50.0, 50.0);
         b.pop();
         b.push("loot");
         RESIN_LOOT_MULTIPLIER = b.comment("Multiplies the chance of finding myrrh and frankincense in chests (the base chances are in data/firmamedica/loot_modifiers). 0 turns it off. Default 1.0, range 0 to 10.")

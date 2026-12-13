@@ -24,7 +24,7 @@
     {
       "type": "patchouli:text",
       "title": "Rare Resins",
-      "text": "These resins come from far across the sea and do not grow here. They turn up now and then in $(thing)old chests$() and ruins.$(br2)Ground fine, they go into $(l:firmamedica/oils)Myrrh Oil$() and $(l:firmamedica/draughts)Theriac$()."
+      "text": "In warm lands, take a $(thing)knife$() to a tree and it may weep resin: $(thing)Myrrh$() from the $(thing)acacia$(), $(thing)Frankincense$() from the $(thing)kapok$(). Trees in cold country give none. Old chests hold some too.$(br2)Ground fine, they go into $(l:firmamedica/oils)Myrrh Oil$() and $(l:firmamedica/draughts)Theriac$()."
     }
   ]
 }

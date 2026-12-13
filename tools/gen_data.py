@@ -87,6 +87,8 @@ w('data/tfc/tags/worldgen/placed_feature/feature/land_plants.json', {'replace': 
 
 # ---------- tags ----------
 w(f'data/{M}/tags/block/willow_bark_sources.json', {'values': ['tfc:wood/log/willow', 'tfc:wood/wood/willow']})
+w(f'data/{M}/tags/block/myrrh_sources.json', {'values': ['tfc:wood/log/acacia', 'tfc:wood/wood/acacia']})
+w(f'data/{M}/tags/block/frankincense_sources.json', {'values': ['tfc:wood/log/kapok', 'tfc:wood/wood/kapok']})
 w(f'data/{M}/tags/block/herb_soil.json', {'values': [{'id': '#tfc:grass', 'required': False}, {'id': '#tfc:dirt', 'required': False},
                                                      {'id': '#tfc:farmland', 'required': False}]})
 w('data/minecraft/tags/block/replaceable_by_trees.json', {'replace': False, 'values': [f'{M}:wild_mint', f'{M}:wild_lavender']})

@@ -1,3 +1,13 @@
+# Firma Medica 1.0.1 (Minecraft 1.21.1, NeoForge)
+
+## New
+- Resin tapping: right-click a block in `#firmamedica:myrrh_sources` (TFC acacia log and wood) or `#firmamedica:frankincense_sources` (TFC kapok log and wood) with a `#c:tools/knife`. The block is stripped and, where TFC's average yearly temperature is at least `resinMinTemperature` (15 C), drops 1 resin with chance `resinChance` (0.35). Uses 1 knife durability. Config `knifeResinTapping`, `resinChance`, `resinMinTemperature` in `firmamedica-server.toml`.
+- Field guide: the Rare Resins page tells where to tap them.
+
+## Fixed
+- Myrrh and frankincense could not be renewed in TFC worlds: TFC has almost no vanilla structure chests, and TFC Ruins fills its vessels without loot tables, so the chest loot modifier rarely or never fired. The chest loot stays as an extra source.
+- Showcase world: milfoil (a TFC fresh water plant) broke off its dry garden row. It now grows in a water channel.
+
 # Firma Medica 1.0.0 (Minecraft 1.21.1, NeoForge)
 
 First release. Requires TerraFirmaCraft 4.2.16+, Firmalife 3.0.16+ and Patchouli. KubeJS is optional. There is no 1.20.1 version, as TerraFirmaCraft 4.2 is 1.21.1 only.

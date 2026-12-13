@@ -26,7 +26,7 @@ Which ailments each effect cures is set by three mob effect tags (see "For modpa
 | Willow Bark | Right-click a TFC willow log or wood with a knife. The log is stripped and drops 2 bark. |
 | Poppy, Calendula, Milfoil | TFC's own wild flowers. |
 | Bay Leaves, Basil Leaves, Oregano | Firmalife's herbs. |
-| Myrrh, Frankincense | Rare resins found in chests (about 6% of chests each). |
+| Myrrh, Frankincense | Right-click a TFC acacia log or wood (myrrh) or kapok log or wood (frankincense) with a knife. The log is stripped and, where the average temperature is 15 C or more, drops a resin 35% of the time. Also found in chests (about 6% of chests each). |
 
 Picking a wild herb by hand gives 1 to 3 sprigs. Cutting it with a knife, scythe or hoe (`#tfc:tools/sharp`) also drops the plant, which can be replanted on dirt, grass or farmland. Fresh mint and lavender decay like greens. Dried herbs keep far longer.
 
@@ -91,6 +91,9 @@ A copy in a world's `serverconfig` folder overrides it for that world.
 | `items.unguentariumCapacity` | 100 | 25 to 1000 | mB an unguentarium holds |
 | `items.knifeBarkStripping` | true | | Knife on a willow log gives bark |
 | `items.barkPerLog` | 2 | 1 to 16 | Bark per stripped log |
+| `items.knifeResinTapping` | true | | Knife on an acacia or kapok log can give myrrh or frankincense |
+| `items.resinChance` | 0.35 | 0 to 1 | Chance a tapped log drops a resin |
+| `items.resinMinTemperature` | 15.0 | -50 to 50 | Lowest average temperature (C) where trees give resin |
 | `loot.resinLootMultiplier` | 1.0 | 0 to 10 | Multiplies the chest chance of myrrh and frankincense; 0 turns it off |
 
 ### Data files
@@ -126,6 +129,8 @@ Use `"item"` (an item id or `#tag`) for items used by hand, or `"fluid"` (a flui
 | `#firmamedica:toxins` (mob effect) | poison, hunger | cured and blocked by Cleansed |
 | `#firmamedica:headache_herbs` (item) | ground and dried mint and lavender, bay leaves, basil leaves | Herbal Tisane |
 | `#firmamedica:wound_herbs` (item) | calendula, milfoil | salve, poultice |
+| `#firmamedica:myrrh_sources` (block) | TFC acacia log and wood | knife resin tapping, gives myrrh |
+| `#firmamedica:frankincense_sources` (block) | TFC kapok log and wood | knife resin tapping, gives frankincense |
 | `#firmamedica:wound_resins` (item) | ground myrrh, ground frankincense | Myrrh Oil |
 | `#firmamedica:theriac_herbs` (item) | oregano, bay leaves | Theriac |
 | `#firmamedica:poultice_cloth` (item) | burlap, wool and silk cloth | poultice |
