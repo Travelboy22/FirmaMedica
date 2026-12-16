@@ -38,5 +38,20 @@
   "fluid_type.firmamedica.herbal_tisane": "Herbal Tisane",
   "fluid_type.firmamedica.theriac": "Theriac",
   "fluid_type.firmamedica.lavender_oil": "Lavender Oil",
-  "fluid_type.firmamedica.myrrh_oil": "Myrrh Oil"
+  "fluid_type.firmamedica.myrrh_oil": "Myrrh Oil",
+  "emi.category.firmamedica.knife_work": "Knife Work",
+  "firmamedica.viewer.knife.strips": "Use a knife on the log",
+  "firmamedica.viewer.knife.chance": "%s%% chance per log",
+  "firmamedica.viewer.knife.warm": "Yearly average %s C or more",
+  "firmamedica.viewer.wild.1": "Grows wild only: there is no recipe.",
+  "firmamedica.viewer.wild.2": "Mint likes cool, moist ground; lavender warm, dry, open hillsides.",
+  "firmamedica.viewer.wild.3": "Cut it with a knife or scythe to take the plant and replant it.",
+  "tag.item.firmamedica.headache_herbs": "Headache Herbs",
+  "tag.item.firmamedica.poultice_cloth": "Poultice Cloth",
+  "tag.item.firmamedica.remedies": "Remedies",
+  "tag.item.firmamedica.theriac_herbs": "Theriac Herbs",
+  "tag.item.firmamedica.wound_herbs": "Wound Herbs",
+  "tag.item.firmamedica.wound_resins": "Ground Resins",
+  "tag.fluid.firmamedica.anointing_oils": "Anointing Oils",
+  "tag.fluid.firmamedica.remedies": "Remedy Fluids"
 }

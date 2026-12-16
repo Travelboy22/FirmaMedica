@@ -1,3 +1,11 @@
+# Firma Medica 1.0.3 (Minecraft 1.21.1, NeoForge)
+
+## New
+- EMI and JEI support (both optional, compile-only; the plugins load only when the viewer is installed):
+  - A **Knife Work** category (`firmamedica:knife_work`) with every `#c:tools/knife` as workstation or catalyst: willow log or wood gives willow bark (`barkPerLog`), acacia gives myrrh and kapok gives frankincense (`resinChance`, only where the yearly average is at least `resinMinTemperature`). The source slots come from the block tags, so add-on logs show; Dynamic Trees branches have no item and are named only by the tree. Numbers follow the server config.
+  - An info page for Wild Mint and Wild Lavender, which only grow in the world.
+  - With both EMI and JEI installed, the JEI plugin registers nothing, so EMI does not show the category twice.
+
 # Firma Medica 1.0.2 (Minecraft 1.21.1, NeoForge)
 
 ## New

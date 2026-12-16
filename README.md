@@ -167,7 +167,7 @@ NativeEvents.onEvent('dev.travelboy.firmamedica.api.RemedyEvent', e => {
 | Minecraft | 1.21.1 |
 | Loader | NeoForge 21.1 |
 | Required | TerraFirmaCraft 4.2.16+, Firmalife 3.0.16+, Patchouli (TFC needs it) |
-| Optional | KubeJS 2101.7+; Dynamic Trees TFC (knife stripping and resin tapping work on its branches) |
+| Optional | KubeJS 2101.7+; Dynamic Trees TFC (knife stripping and resin tapping work on its branches); EMI or JEI (Knife Work category and wild herb info) |
 
 There is no 1.20.1 version: TerraFirmaCraft 4.2 is 1.21.1 only.
 
