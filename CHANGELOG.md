@@ -1,3 +1,8 @@
+# Firma Medica 1.0.2 (Minecraft 1.21.1, NeoForge)
+
+## New
+- Dynamic Trees support (optional, no dependency): with Dynamic Trees TFC installed, wild trees are built from `dttfc:*_branch` blocks instead of TFC logs. `#firmamedica:willow_bark_sources`, `#firmamedica:myrrh_sources` and `#firmamedica:frankincense_sources` now also hold `dttfc:willow_branch`, `dttfc:acacia_branch` and `dttfc:kapok_branch` as optional entries (`"required": false`), so knife bark stripping and resin tapping work on wild Dynamic Trees. A tapped branch becomes `dttfc:stripped_<wood>_branch` with the same radius, so the tree stays whole. Climate check and resin chance are unchanged.
+
 # Firma Medica 1.0.1 (Minecraft 1.21.1, NeoForge)
 
 ## New

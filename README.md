@@ -129,15 +129,15 @@ Use `"item"` (an item id or `#tag`) for items used by hand, or `"fluid"` (a flui
 | `#firmamedica:toxins` (mob effect) | poison, hunger | cured and blocked by Cleansed |
 | `#firmamedica:headache_herbs` (item) | ground and dried mint and lavender, bay leaves, basil leaves | Herbal Tisane |
 | `#firmamedica:wound_herbs` (item) | calendula, milfoil | salve, poultice |
-| `#firmamedica:myrrh_sources` (block) | TFC acacia log and wood | knife resin tapping, gives myrrh |
-| `#firmamedica:frankincense_sources` (block) | TFC kapok log and wood | knife resin tapping, gives frankincense |
+| `#firmamedica:myrrh_sources` (block) | TFC acacia log and wood, `dttfc:acacia_branch` if present | knife resin tapping, gives myrrh |
+| `#firmamedica:frankincense_sources` (block) | TFC kapok log and wood, `dttfc:kapok_branch` if present | knife resin tapping, gives frankincense |
 | `#firmamedica:wound_resins` (item) | ground myrrh, ground frankincense | Myrrh Oil |
 | `#firmamedica:theriac_herbs` (item) | oregano, bay leaves | Theriac |
 | `#firmamedica:poultice_cloth` (item) | burlap, wool and silk cloth | poultice |
 | `#firmamedica:remedies` (item) | salve, poultice, unguentarium | grouping |
 | `#firmamedica:anointing_oils` (fluid) | lavender_oil, myrrh_oil | what an unguentarium accepts |
 | `#firmamedica:remedies` (fluid) | all six remedy liquids | grouping |
-| `#firmamedica:willow_bark_sources` (block) | TFC willow log and wood | knife bark stripping |
+| `#firmamedica:willow_bark_sources` (block) | TFC willow log and wood, `dttfc:willow_branch` if present | knife bark stripping |
 | `#firmamedica:herb_soil` (block) | TFC grass, dirt, farmland | where the herbs can grow |
 
 The four draughts are added to `#tfc:drinkables`, and all six liquids to `#tfc:ingredients` (so pots and barrels accept them).
@@ -167,7 +167,7 @@ NativeEvents.onEvent('dev.travelboy.firmamedica.api.RemedyEvent', e => {
 | Minecraft | 1.21.1 |
 | Loader | NeoForge 21.1 |
 | Required | TerraFirmaCraft 4.2.16+, Firmalife 3.0.16+, Patchouli (TFC needs it) |
-| Optional | KubeJS 2101.7+ |
+| Optional | KubeJS 2101.7+; Dynamic Trees TFC (knife stripping and resin tapping work on its branches) |
 
 There is no 1.20.1 version: TerraFirmaCraft 4.2 is 1.21.1 only.
 

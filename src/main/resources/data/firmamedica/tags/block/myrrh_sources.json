@@ -1,6 +1,10 @@
 {
   "values": [
     "tfc:wood/log/acacia",
-    "tfc:wood/wood/acacia"
+    "tfc:wood/wood/acacia",
+    {
+      "id": "dttfc:acacia_branch",
+      "required": false
+    }
   ]
 }

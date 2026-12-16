@@ -80,7 +80,8 @@ public final class BarkStripping {
     /**
      * TFC only strips logs for axes, so for a knife the stripped block is found by TFC's naming:
      * ns:wood/log/x becomes ns:wood/stripped_log/x and ns:wood/wood/x becomes ns:wood/stripped_wood/x
-     * (ArborFirmaCraft uses the same names). Block state properties such as the axis are kept.
+     * (ArborFirmaCraft uses the same names). Dynamic Trees branches become ns:stripped_x_branch.
+     * Block state properties such as the axis or a branch's radius are kept.
      */
     @Nullable
     static BlockState strippedByName(BlockState state) {
@@ -90,6 +91,8 @@ public final class BarkStripping {
         if (path.contains("/log/")) stripped = path.replace("/log/", "/stripped_log/");
         else if (path.contains("/wood/wood/")) stripped = path.replace("/wood/wood/", "/wood/stripped_wood/");
         else if (path.startsWith("wood/wood/")) stripped = "wood/stripped_wood/" + path.substring("wood/wood/".length());
+        // Dynamic Trees (dttfc:acacia_branch and so on): the stripped branch keeps the radius, so the tree stays whole
+        else if (path.endsWith("_branch") && !path.startsWith("stripped_")) stripped = "stripped_" + path;
         else return null;
         return BuiltInRegistries.BLOCK.getOptional(ResourceLocation.fromNamespaceAndPath(id.getNamespace(), stripped))
                 .map(b -> b.withPropertiesOf(state)).orElse(null);

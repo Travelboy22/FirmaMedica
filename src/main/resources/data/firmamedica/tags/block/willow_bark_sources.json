@@ -1,6 +1,10 @@
 {
   "values": [
     "tfc:wood/log/willow",
-    "tfc:wood/wood/willow"
+    "tfc:wood/wood/willow",
+    {
+      "id": "dttfc:willow_branch",
+      "required": false
+    }
   ]
 }

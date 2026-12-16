@@ -86,9 +86,15 @@ w('data/tfc/tags/worldgen/placed_feature/feature/land_plants.json', {'replace': 
     f'{M}:wild_mint_patch', f'{M}:wild_lavender_patch']})
 
 # ---------- tags ----------
-w(f'data/{M}/tags/block/willow_bark_sources.json', {'values': ['tfc:wood/log/willow', 'tfc:wood/wood/willow']})
-w(f'data/{M}/tags/block/myrrh_sources.json', {'values': ['tfc:wood/log/acacia', 'tfc:wood/wood/acacia']})
-w(f'data/{M}/tags/block/frankincense_sources.json', {'values': ['tfc:wood/log/kapok', 'tfc:wood/wood/kapok']})
+def tree_tag(name, wood):
+    # TFC log and wood, plus the Dynamic Trees TFC branch when that mod is installed (wild trees are DT branches then)
+    w(f'data/{M}/tags/block/{name}.json', {'values': [f'tfc:wood/log/{wood}', f'tfc:wood/wood/{wood}',
+                                                       {'id': f'dttfc:{wood}_branch', 'required': False}]})
+
+
+tree_tag('willow_bark_sources', 'willow')
+tree_tag('myrrh_sources', 'acacia')
+tree_tag('frankincense_sources', 'kapok')
 w(f'data/{M}/tags/block/herb_soil.json', {'values': [{'id': '#tfc:grass', 'required': False}, {'id': '#tfc:dirt', 'required': False},
                                                      {'id': '#tfc:farmland', 'required': False}]})
 w('data/minecraft/tags/block/replaceable_by_trees.json', {'replace': False, 'values': [f'{M}:wild_mint', f'{M}:wild_lavender']})

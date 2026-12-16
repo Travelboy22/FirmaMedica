@@ -1,6 +1,10 @@
 {
   "values": [
     "tfc:wood/log/kapok",
-    "tfc:wood/wood/kapok"
+    "tfc:wood/wood/kapok",
+    {
+      "id": "dttfc:kapok_branch",
+      "required": false
+    }
   ]
 }
